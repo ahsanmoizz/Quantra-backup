@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx:*)",
+      "Bash(dir quantra:*)",
+      "Bash(npm install:*)",
+      "Bash(npm --version)",
+      "Bash(dir node_modules)",
+      "Bash(dir *.config.*)"
+    ]
+  }
+}

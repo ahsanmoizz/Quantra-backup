@@ -1,0 +1,21 @@
+{
+  "name": "Quantra",
+  "short_name": "Quantra",
+  "description": "Precision. Profit. Power. Next-Gen Trading Platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0E14",
+  "theme_color": "#F4B942",
+  "icons": [
+    {
+      "src": "/logoT1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logoT1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0A0F1E;
+  --foreground: #E2E8F0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+  --font-display: var(--font-orbitron), sans-serif;
+  --color-primary-500: #F4B942;
+  --color-primary-600: #D4A030;
+  --color-dark-900: #0A0F1E;
+  --color-dark-800: #111827;
+  --color-dark-700: #1A2235;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A2235;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2A3A5C;
+}
+
+/* Gold glow effects */
+.neon-glow {
+  box-shadow: 0 0 10px #F4B942, 0 0 20px #F4B942, 0 0 40px rgba(244, 185, 66, 0.3);
+}
+
+.neon-text {
+  text-shadow: 0 0 10px #F4B942, 0 0 20px #F4B942, 0 0 40px rgba(244, 185, 66, 0.3);
+}
+
+/* Gold gradient */
+.bg-gradient-neon {
+  background: linear-gradient(135deg, #F4B942 0%, #D4A030 50%, #B8860B 100%);
+}
+
+.text-gradient-neon {
+  background: linear-gradient(135deg, #F4B942 0%, #D4A030 50%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Dark gradient background */
+.bg-gradient-dark {
+  background: linear-gradient(180deg, #0A0F1E 0%, #111827 50%, #0A0F1E 100%);
+}
+
+/* Glass morphism */
+.glass {
+  background: rgba(17, 24, 39, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(244, 185, 66, 0.1);
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
